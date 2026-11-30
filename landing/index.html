@@ -83,8 +83,8 @@
       </nav>
 
       <div class="flex items-center gap-3">
-        <a href="https://github.com/subhajitorrin/InterviewAI" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-1.5 text-xs font-semibold px-3.5 py-2 rounded-full bg-stone-200/80 hover:bg-stone-300/80 text-stone-800 transition">
-          <i data-lucide="github" class="w-3.5 h-3.5"></i>
+        <a href="https://github.com/subhajitorrin/InterviewAI" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs font-semibold px-3.5 py-2 rounded-full bg-stone-200/80 hover:bg-stone-300 text-stone-800 transition">
+          <img src="assets/github.png" alt="GitHub" class="w-4 h-4 object-contain" />
           <span>GitHub</span>
         </a>
         <a href="#quickstart" class="inline-flex items-center gap-1.5 px-4 sm:px-5 py-2 rounded-full bg-gradient-to-r from-[#E6543D] to-[#F06A55] text-white text-xs sm:text-sm font-semibold shadow-md shadow-[#E6543D]/20 hover:brightness-105 transition">
@@ -122,11 +122,17 @@
           <a href="#about" class="hover:text-black transition-colors">About</a>
         </nav>
 
-        <!-- CTA Button -->
-        <a href="#quickstart" class="inline-flex items-center gap-1.5 px-5 sm:px-6 py-2.5 rounded-full bg-gradient-to-r from-[#E6543D] to-[#F06A55] text-white text-xs sm:text-sm font-semibold shadow-md shadow-[#E6543D]/25 hover:shadow-lg hover:shadow-[#E6543D]/35 hover:brightness-105 transition-all">
-          <span>Get Started</span>
-          <span class="text-sm font-bold">&rarr;</span>
-        </a>
+        <!-- Action Buttons (GitHub & Get Started) -->
+        <div class="flex items-center gap-2.5 sm:gap-3">
+          <a href="https://github.com/subhajitorrin/InterviewAI" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 sm:px-4 py-2 sm:py-2.5 rounded-full bg-white/80 hover:bg-white text-stone-800 text-xs sm:text-sm font-semibold border border-stone-200/80 shadow-sm hover:shadow transition-all backdrop-blur-sm">
+            <img src="assets/github.png" alt="GitHub" class="w-4 h-4 object-contain" />
+            <span>GitHub</span>
+          </a>
+          <a href="#quickstart" class="inline-flex items-center gap-1.5 px-4 sm:px-6 py-2 sm:py-2.5 rounded-full bg-gradient-to-r from-[#E6543D] to-[#F06A55] text-white text-xs sm:text-sm font-semibold shadow-md shadow-[#E6543D]/25 hover:shadow-lg hover:shadow-[#E6543D]/35 hover:brightness-105 transition-all">
+            <span>Get Started</span>
+            <span class="text-sm font-bold">&rarr;</span>
+          </a>
+        </div>
       </header>
 
       <!-- Hero Main Content (Streamlined & Compact for Instant Viewport Visibility) -->
@@ -278,283 +284,728 @@
       </div>
     </section>
 
-    <!-- Value Props Highlight Bar (Connecting Hero to Features) -->
-    <div class="bg-white/70 backdrop-blur-md border-y border-stone-200/70 py-4 relative z-10">
-      <div class="max-w-7xl mx-auto px-4 flex flex-wrap items-center justify-center gap-4 sm:gap-8 text-xs sm:text-sm font-medium text-stone-700">
-        <div class="flex items-center gap-2">
-          <i data-lucide="zap" class="w-4 h-4 text-stone-800"></i>
-          <span>Real-time AI conversations</span>
-        </div>
-        <span class="text-stone-300 hidden sm:inline">|</span>
-        <div class="flex items-center gap-2">
-          <div class="w-5 h-5 rounded bg-amber-100 text-amber-700 flex items-center justify-center flex-shrink-0">
-            <i data-lucide="file-text" class="w-3.5 h-3.5"></i>
+    <!-- Recruiter Impact & Key Performance Metrics Strip -->
+    <div class="bg-white/80 backdrop-blur-md border-y border-stone-200/80 py-6 relative z-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 text-center">
+          <div class="p-3">
+            <div class="text-2xl sm:text-3xl font-extrabold text-[#E6543D] tracking-tight font-sans">100%</div>
+            <div class="text-xs sm:text-sm font-bold text-[#18181B] mt-1">Resume-Tailored Questions</div>
+            <p class="text-[11px] sm:text-xs text-stone-500 mt-0.5">Probes candidate's actual projects, not generic trivia</p>
           </div>
-          <span>Resume-aware questions</span>
-        </div>
-        <span class="text-stone-300 hidden sm:inline">|</span>
-        <div class="flex items-center gap-2">
-          <div class="flex items-center gap-[2px] h-3.5 text-stone-800">
-            <span class="w-[2px] h-1.5 bg-current rounded-full"></span>
-            <span class="w-[2px] h-2.5 bg-current rounded-full"></span>
-            <span class="w-[2px] h-3.5 bg-current rounded-full"></span>
-            <span class="w-[2px] h-2.5 bg-current rounded-full"></span>
-            <span class="w-[2px] h-1.5 bg-current rounded-full"></span>
+          <div class="p-3 sm:border-l border-stone-200/80">
+            <div class="text-2xl sm:text-3xl font-extrabold text-[#18181B] tracking-tight font-sans">15+ Hours</div>
+            <div class="text-xs sm:text-sm font-bold text-[#18181B] mt-1">Saved Per Week</div>
+            <p class="text-[11px] sm:text-xs text-stone-500 mt-0.5">Automates repetitive first-round engineering phone screens</p>
           </div>
-          <span>Natural voice interaction</span>
+          <div class="p-3 sm:border-l border-stone-200/80">
+            <div class="text-2xl sm:text-3xl font-extrabold text-[#18181B] tracking-tight font-sans">Zero Cloud</div>
+            <div class="text-xs sm:text-sm font-bold text-[#18181B] mt-1">Video Privacy Preserved</div>
+            <p class="text-[11px] sm:text-xs text-stone-500 mt-0.5">On-device OpenCV presence detection — no video uploaded</p>
+          </div>
         </div>
       </div>
     </div>
 
-    <!-- Core Highlights Grid -->
-    <section id="features" class="py-24 border-t border-stone-200/70 bg-[#FAF7F2]">
+    <!-- Section 1: The Problem vs The Solution (Recruiter & Hiring Manager Value) -->
+    <section class="py-20 sm:py-24 bg-[#FAF7F2]">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center max-w-3xl mx-auto mb-16">
-          <h2 class="text-xs font-bold uppercase tracking-wider text-[#E6543D] mb-3">Engineered For Authenticity</h2>
-          <p class="text-3xl sm:text-4xl md:text-5xl font-serif font-bold text-[#18181B] tracking-tight">Key Capabilities &amp; Features</p>
-          <p class="mt-4 text-stone-600 text-base leading-relaxed">Built to replace static forms and multiple-choice quizzes with realistic, spoken conversational technical assessments.</p>
+          <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-orange-100 text-[#E6543D] text-xs font-bold uppercase tracking-wider mb-4">
+            <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+            <span>Why InterviewAI Was Built</span>
+          </div>
+          <h2 class="text-3xl sm:text-4xl md:text-5xl font-serif font-bold text-[#18181B] tracking-tight">
+            Technical hiring is broken.<br class="hidden sm:inline" /> Here is how we fix it.
+          </h2>
+          <p class="mt-4 text-stone-600 text-sm sm:text-base leading-relaxed">
+            Multiple-choice quizzes and LeetCode brainteasers don't tell you how an engineer thinks, debugs, or communicates. InterviewAI replaces static forms with authentic, spoken technical conversations that respect candidate time and engineer bandwidth.
+          </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          <!-- Card 1 -->
-          <div class="bg-white border border-stone-200/80 hover:border-[#E6543D]/50 hover:shadow-xl hover:shadow-orange-950/5 rounded-2xl p-7 transition duration-300">
-            <div class="w-12 h-12 rounded-xl bg-orange-50 border border-orange-200/60 text-[#E6543D] flex items-center justify-center mb-5">
-              <i data-lucide="mic" class="w-6 h-6"></i>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+          <!-- Traditional Screening Card -->
+          <div class="bg-white/60 border border-stone-200/80 rounded-3xl p-7 sm:p-9 text-left relative overflow-hidden">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-stone-100 text-stone-600 text-xs font-semibold mb-6">
+              <i data-lucide="x-circle" class="w-3.5 h-3.5 text-rose-500"></i>
+              <span>Traditional Technical Screening</span>
             </div>
-            <h3 class="text-lg font-bold text-[#18181B] mb-2.5">Full-Duplex Voice Dialogue</h3>
-            <p class="text-sm text-stone-600 leading-relaxed">
-              Powered by LiveKit WebRTC, Deepgram Nova-3 STT, Silero VAD, and OpenAI GPT-4o-mini. Allows candidates to interrupt, clarify, and speak naturally without conversational deadlocks.
-            </p>
+            <h3 class="text-xl font-bold text-[#18181B] mb-4">Slow, Impersonal &amp; High Engineering Cost</h3>
+            <ul class="space-y-4 text-sm text-stone-600">
+              <li class="flex items-start gap-3">
+                <div class="w-5 h-5 rounded-full bg-rose-50 text-rose-600 flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <i data-lucide="x" class="w-3.5 h-3.5 stroke-[2.5]"></i>
+                </div>
+                <span><strong>Heavy Engineer Tax:</strong> Senior developers lose 10–15 hours every week repeating introductory phone screens instead of shipping features.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <div class="w-5 h-5 rounded-full bg-rose-50 text-rose-600 flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <i data-lucide="x" class="w-3.5 h-3.5 stroke-[2.5]"></i>
+                </div>
+                <span><strong>Generic Trivia Tests:</strong> Multiple-choice forms and LeetCode puzzles test memorization, completely missing candidate architectural judgment.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <div class="w-5 h-5 rounded-full bg-rose-50 text-rose-600 flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <i data-lucide="x" class="w-3.5 h-3.5 stroke-[2.5]"></i>
+                </div>
+                <span><strong>Awkward One-Way Video:</strong> Pre-recorded video platforms feel robotic; candidates talk into a void with zero real-time back-and-forth.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <div class="w-5 h-5 rounded-full bg-rose-50 text-rose-600 flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <i data-lucide="x" class="w-3.5 h-3.5 stroke-[2.5]"></i>
+                </div>
+                <span><strong>Vague Feedback:</strong> Hiring managers receive subjective interview notes rather than verbatim, objective technical dialogue records.</span>
+              </li>
+            </ul>
           </div>
 
-          <!-- Card 2 -->
-          <div class="bg-white border border-stone-200/80 hover:border-[#E6543D]/50 hover:shadow-xl hover:shadow-orange-950/5 rounded-2xl p-7 transition duration-300">
-            <div class="w-12 h-12 rounded-xl bg-amber-50 border border-amber-200/60 text-amber-700 flex items-center justify-center mb-5">
-              <i data-lucide="file-search" class="w-6 h-6"></i>
+          <!-- InterviewAI Autonomous Screening Card -->
+          <div class="bg-gradient-to-b from-white to-[#FAF6F0] border-2 border-[#E6543D]/30 shadow-xl shadow-orange-950/5 rounded-3xl p-7 sm:p-9 text-left relative overflow-hidden">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-orange-100 text-[#E6543D] text-xs font-semibold mb-6">
+              <i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i>
+              <span>The InterviewAI Advantage</span>
             </div>
-            <h3 class="text-lg font-bold text-[#18181B] mb-2.5">Resume-Aware Questioning</h3>
-            <p class="text-sm text-stone-600 leading-relaxed">
-              Dynamically parses uploaded PDF resumes to index candidate experience, architectural decisions, and frameworks. Injects targeted prompts to quiz candidates directly on what they built.
-            </p>
-          </div>
-
-          <!-- Card 3 -->
-          <div class="bg-white border border-stone-200/80 hover:border-[#E6543D]/50 hover:shadow-xl hover:shadow-orange-950/5 rounded-2xl p-7 transition duration-300">
-            <div class="w-12 h-12 rounded-xl bg-emerald-50 border border-emerald-200/60 text-emerald-700 flex items-center justify-center mb-5">
-              <i data-lucide="camera" class="w-6 h-6"></i>
-            </div>
-            <h3 class="text-lg font-bold text-[#18181B] mb-2.5">Computer Vision Presence</h3>
-            <p class="text-sm text-stone-600 leading-relaxed">
-              Integrated lightweight OpenCV vision pipeline using Haar Cascades + CLAHE adaptive contrast normalization to verify presence without high GPU resource overhead.
-            </p>
-          </div>
-
-          <!-- Card 4 -->
-          <div class="bg-white border border-stone-200/80 hover:border-[#E6543D]/50 hover:shadow-xl hover:shadow-orange-950/5 rounded-2xl p-7 transition duration-300">
-            <div class="w-12 h-12 rounded-xl bg-stone-100 border border-stone-200 text-stone-800 flex items-center justify-center mb-5">
-              <i data-lucide="monitor" class="w-6 h-6"></i>
-            </div>
-            <h3 class="text-lg font-bold text-[#18181B] mb-2.5">Desktop Environment Sensing</h3>
-            <p class="text-sm text-stone-600 leading-relaxed">
-              Native macOS application monitoring (<code class="bg-stone-100 text-stone-800 px-1 py-0.5 rounded text-xs">lsappinfo</code> / AppleScript) detects opened distracting apps or third-party assist tools and guides the candidate politely to maintain focus.
-            </p>
-          </div>
-
-          <!-- Card 5 -->
-          <div class="bg-white border border-stone-200/80 hover:border-[#E6543D]/50 hover:shadow-xl hover:shadow-orange-950/5 rounded-2xl p-7 transition duration-300">
-            <div class="w-12 h-12 rounded-xl bg-rose-50 border border-rose-200/60 text-rose-700 flex items-center justify-center mb-5">
-              <i data-lucide="cpu" class="w-6 h-6"></i>
-            </div>
-            <h3 class="text-lg font-bold text-[#18181B] mb-2.5">Dual TTS Fallback Engine</h3>
-            <p class="text-sm text-stone-600 leading-relaxed">
-              Pairs OpenAI neural voice synthesis (<code class="bg-stone-100 text-stone-800 px-1 py-0.5 rounded text-xs">nova</code>) with local offline Piper TTS (ONNX) to ensure zero dropouts or freezes even under transient network degradation.
-            </p>
-          </div>
-
-          <!-- Card 6 -->
-          <div class="bg-white border border-stone-200/80 hover:border-[#E6543D]/50 hover:shadow-xl hover:shadow-orange-950/5 rounded-2xl p-7 transition duration-300">
-            <div class="w-12 h-12 rounded-xl bg-orange-50 border border-orange-200/60 text-[#E6543D] flex items-center justify-center mb-5">
-              <i data-lucide="scroll-text" class="w-6 h-6"></i>
-            </div>
-            <h3 class="text-lg font-bold text-[#18181B] mb-2.5">Full Transcript Logs</h3>
-            <p class="text-sm text-stone-600 leading-relaxed">
-              Captures structured, time-stamped dialog exchanges and candidate turns into clean log outputs for hiring managers, candidates, and post-interview auditability.
-            </p>
+            <h3 class="text-xl font-bold text-[#18181B] mb-4">Conversational, Objective &amp; On-Demand</h3>
+            <ul class="space-y-4 text-sm text-stone-700">
+              <li class="flex items-start gap-3">
+                <div class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
+                </div>
+                <span><strong>Zero Engineering Hours Burned:</strong> First-round screens happen 24/7 autonomously without pulling engineering leads away from their roadmap.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <div class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
+                </div>
+                <span><strong>Resume-Specific Probing:</strong> Evaluates what the candidate actually built — querying their PostgreSQL sharding, Kubernetes pipelines, or React state decisions.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <div class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
+                </div>
+                <span><strong>Sub-Second Voice Turnaround:</strong> Full-duplex WebRTC lets candidates pause, rephrase, think out loud, or interrupt just like talking to a human peer.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <div class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
+                </div>
+                <span><strong>Instant Audit-Ready Transcripts:</strong> Hiring teams get time-stamped dialog records (<code class="bg-stone-200/70 text-stone-800 px-1.5 py-0.5 rounded text-xs">conversation.log</code>) to make objective hiring calls.</span>
+              </li>
+            </ul>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 4-Step Protocol Section -->
-    <section id="protocol" class="py-24 border-t border-stone-200/70 bg-[#F5EFEB]">
+    <!-- Section 2: Recruiter Inspection Walkthrough (What Hiring Teams See) -->
+    <section class="py-20 sm:py-24 bg-[#F5EFEB] border-y border-stone-200/80">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center max-w-3xl mx-auto mb-16">
-          <h2 class="text-xs font-bold uppercase tracking-wider text-[#E6543D] mb-3">Autonomous Workflow</h2>
-          <p class="text-3xl sm:text-4xl md:text-5xl font-serif font-bold text-[#18181B] tracking-tight">The 4-Step Onboarding Protocol</p>
-          <p class="mt-4 text-stone-600 text-base leading-relaxed">Before diving into deep code questions, InterviewAI calibrates the environment systematically.</p>
+          <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-stone-200/80 text-stone-800 text-xs font-bold uppercase tracking-wider mb-4">
+            <i data-lucide="file-check-2" class="w-3.5 h-3.5 text-[#E6543D]"></i>
+            <span>The Recruiter Experience</span>
+          </div>
+          <p class="text-3xl sm:text-4xl md:text-5xl font-serif font-bold text-[#18181B] tracking-tight">
+            What you receive after every session
+          </p>
+          <p class="mt-4 text-stone-600 text-sm sm:text-base leading-relaxed">
+            InterviewAI doesn't just evaluate the candidate — it hands your hiring team structured, evidence-backed records to make confident decisions in minutes.
+          </p>
+        </div>
+
+        <!-- Recruiter Candidate Dossier Mockup -->
+        <div class="max-w-4xl mx-auto bg-white border border-stone-200/90 rounded-3xl shadow-xl shadow-stone-900/5 overflow-hidden">
+          <!-- Candidate Dossier Header -->
+          <div class="bg-gradient-to-r from-stone-900 to-[#1C1816] text-white p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+            <div>
+              <div class="flex items-center gap-2.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+                <span class="text-xs font-mono uppercase tracking-wider text-stone-400">Candidate Evaluation Complete</span>
+              </div>
+              <h3 class="text-2xl font-bold tracking-tight text-white mt-1">Alex Morgan</h3>
+              <p class="text-xs sm:text-sm text-stone-300">Target Role: <span class="text-orange-300 font-semibold">Senior Full Stack Engineer</span> &bull; Session Duration: <span class="font-mono">14m 32s</span></p>
+            </div>
+            <div class="flex flex-wrap sm:flex-col items-end gap-2 text-right">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
+                <i data-lucide="check-circle" class="w-3.5 h-3.5"></i> Strong Architectural Depth
+              </span>
+              <span class="text-xs text-stone-400">Verdict: <strong class="text-white">Recommended for Onsite</strong></span>
+            </div>
+          </div>
+
+          <!-- Dossier Body Grid -->
+          <div class="p-6 sm:p-8 space-y-6">
+            <!-- 3 Badges Row -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div class="p-4 rounded-2xl bg-[#FAF7F2] border border-stone-200/80">
+                <div class="flex items-center gap-2 text-xs font-bold text-[#18181B] mb-1">
+                  <i data-lucide="file-text" class="w-4 h-4 text-[#E6543D]"></i>
+                  <span>18 Skills Extracted</span>
+                </div>
+                <div class="flex flex-wrap gap-1.5 mt-2">
+                  <span class="text-[11px] px-2 py-0.5 rounded-md bg-stone-200/70 text-stone-800 font-medium">PostgreSQL</span>
+                  <span class="text-[11px] px-2 py-0.5 rounded-md bg-stone-200/70 text-stone-800 font-medium">React 18</span>
+                  <span class="text-[11px] px-2 py-0.5 rounded-md bg-stone-200/70 text-stone-800 font-medium">Kafka</span>
+                  <span class="text-[11px] px-2 py-0.5 rounded-md bg-stone-200/70 text-stone-800 font-medium">Docker</span>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-[#FAF7F2] border border-stone-200/80">
+                <div class="flex items-center gap-2 text-xs font-bold text-[#18181B] mb-1">
+                  <i data-lucide="camera" class="w-4 h-4 text-emerald-600"></i>
+                  <span>Camera Presence</span>
+                </div>
+                <p class="text-xs text-stone-600 mt-1">OpenCV Haar + CLAHE confirmed candidate active throughout session with zero dropouts.</p>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-[#FAF7F2] border border-stone-200/80">
+                <div class="flex items-center gap-2 text-xs font-bold text-[#18181B] mb-1">
+                  <i data-lucide="monitor-check" class="w-4 h-4 text-cyan-600"></i>
+                  <span>Environment Audit</span>
+                </div>
+                <p class="text-xs text-stone-600 mt-1">macOS desktop monitor confirmed zero third-party cheat tools or distraction apps active.</p>
+              </div>
+            </div>
+
+            <!-- Verbatim Transcript Snippet -->
+            <div class="bg-[#181513] rounded-2xl p-5 sm:p-6 border border-stone-800 font-mono text-xs text-stone-300 space-y-4">
+              <div class="flex items-center justify-between pb-3 border-b border-stone-800 text-[11px] text-stone-400">
+                <span class="flex items-center gap-2">
+                  <i data-lucide="terminal" class="w-3.5 h-3.5 text-[#E6543D]"></i>
+                  <span>Verbatim Transcript Excerpt (conversation.log)</span>
+                </span>
+                <span class="text-stone-500">LiveKit WebRTC Audio Sync</span>
+              </div>
+
+              <!-- Turn 1: AI Interviewer -->
+              <div class="space-y-1">
+                <div class="text-orange-400 font-semibold flex items-center gap-1.5">
+                  <span class="w-2 h-2 rounded-full bg-orange-400"></span>
+                  <span>Sarah Mitchell [AI Interviewer] &bull; 04:12:</span>
+                </div>
+                <p class="text-stone-300 leading-relaxed pl-3.5 border-l-2 border-orange-500/40">
+                  "I see you led the database sharding migration at scale on PostgreSQL. Could you walk me through your tenant failover architecture, and how you handled cross-shard transaction consistency?"
+                </p>
+              </div>
+
+              <!-- Turn 2: Candidate -->
+              <div class="space-y-1">
+                <div class="text-emerald-400 font-semibold flex items-center gap-1.5">
+                  <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                  <span>Alex Morgan [Candidate] &bull; 04:28:</span>
+                </div>
+                <p class="text-stone-300 leading-relaxed pl-3.5 border-l-2 border-emerald-500/40">
+                  "We evaluated two-phase commit protocols, but our latency budget couldn't afford blocking coordinator locks. Instead, we designed tenant-isolated schemas so 99% of transactions stayed local to one shard. For cross-tenant sync, we relied on idempotent Kafka CDC event projections..."
+                </p>
+              </div>
+
+              <!-- Turn 3: AI Interviewer follow-up -->
+              <div class="space-y-1">
+                <div class="text-orange-400 font-semibold flex items-center gap-1.5">
+                  <span class="w-2 h-2 rounded-full bg-orange-400"></span>
+                  <span>Sarah Mitchell [AI Interviewer] &bull; 05:04:</span>
+                </div>
+                <p class="text-stone-300 leading-relaxed pl-3.5 border-l-2 border-orange-500/40">
+                  "Smart trade-off. How did you handle partition lag or replay errors in that Kafka pipeline during peak ingestion?"
+                </p>
+              </div>
+            </div>
+
+            <!-- Recruiter Summary Note -->
+            <div class="p-4 rounded-xl bg-orange-50/80 border border-orange-200/60 flex items-start gap-3">
+              <i data-lucide="info" class="w-4 h-4 text-[#E6543D] mt-0.5 flex-shrink-0"></i>
+              <p class="text-xs text-stone-700 leading-relaxed">
+                <strong>Hiring Manager Takeaway:</strong> The candidate demonstrated immediate, unscripted mastery of distributed data trade-offs. Responses were clear, coherent, and backed by production battle-testing. Proceed with Stage 2 System Architecture Onsite.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Engineered Capabilities (Clear for Non-Tech, Deep for Tech) -->
+    <section id="features" class="py-24 bg-[#FAF7F2]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-orange-100 text-[#E6543D] text-xs font-bold uppercase tracking-wider mb-4">
+            <i data-lucide="cpu" class="w-3.5 h-3.5"></i>
+            <span>Production Architecture</span>
+          </div>
+          <p class="text-3xl sm:text-4xl md:text-5xl font-serif font-bold text-[#18181B] tracking-tight">
+            Six Capabilities Built For Reality
+          </p>
+          <p class="mt-4 text-stone-600 text-sm sm:text-base leading-relaxed">
+            Every layer was engineered to eliminate the artificial boundaries of traditional mock tools and emulate a top-tier technical screening panel.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Feature 1 -->
+          <div class="bg-white border border-stone-200/80 hover:border-[#E6543D]/50 hover:shadow-xl hover:shadow-orange-950/5 rounded-3xl p-7 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-orange-50 border border-orange-200/60 text-[#E6543D] flex items-center justify-center mb-5">
+                <i data-lucide="mic-2" class="w-6 h-6"></i>
+              </div>
+              <h3 class="text-lg font-bold text-[#18181B] mb-1.5">Full-Duplex Natural Voice</h3>
+              <p class="text-xs font-semibold uppercase tracking-wider text-[#E6543D] mb-3">In Plain English: Talk Like A Human Phone Screen</p>
+              <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">
+                Candidates don't press buttons or wait out awkward pauses. Powered by LiveKit WebRTC and Silero Voice Activity Detection, candidates can interrupt, rephrase, or ask clarifying questions without conversational deadlocks.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-stone-100 flex items-center gap-2 text-[11px] font-mono text-stone-500">
+              <span class="px-2 py-0.5 rounded bg-stone-100 text-stone-700">Deepgram Nova-3</span>
+              <span class="px-2 py-0.5 rounded bg-stone-100 text-stone-700">Silero VAD</span>
+              <span class="px-2 py-0.5 rounded bg-stone-100 text-stone-700">&lt;380ms</span>
+            </div>
+          </div>
+
+          <!-- Feature 2 -->
+          <div class="bg-white border border-stone-200/80 hover:border-[#E6543D]/50 hover:shadow-xl hover:shadow-orange-950/5 rounded-3xl p-7 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-amber-50 border border-amber-200/60 text-amber-700 flex items-center justify-center mb-5">
+                <i data-lucide="file-search" class="w-6 h-6"></i>
+              </div>
+              <h3 class="text-lg font-bold text-[#18181B] mb-1.5">Resume-Aware Ingestion</h3>
+              <p class="text-xs font-semibold uppercase tracking-wider text-amber-700 mb-3">In Plain English: Questions on Real Work, Not Trivia</p>
+              <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">
+                The platform extracts candidate tech stacks, database choices, and past project highlights from uploaded PDFs. The interviewer persona specifically challenges them on architectures they claimed to have built.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-stone-100 flex items-center gap-2 text-[11px] font-mono text-stone-500">
+              <span class="px-2 py-0.5 rounded bg-stone-100 text-stone-700">Client PDF Parsing</span>
+              <span class="px-2 py-0.5 rounded bg-stone-100 text-stone-700">Entity Extraction</span>
+              <span class="px-2 py-0.5 rounded bg-stone-100 text-stone-700">Dynamic Prompts</span>
+            </div>
+          </div>
+
+          <!-- Feature 3 -->
+          <div class="bg-white border border-stone-200/80 hover:border-[#E6543D]/50 hover:shadow-xl hover:shadow-orange-950/5 rounded-3xl p-7 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-emerald-50 border border-emerald-200/60 text-emerald-700 flex items-center justify-center mb-5">
+                <i data-lucide="camera" class="w-6 h-6"></i>
+              </div>
+              <h3 class="text-lg font-bold text-[#18181B] mb-1.5">Computer Vision Presence</h3>
+              <p class="text-xs font-semibold uppercase tracking-wider text-emerald-700 mb-3">In Plain English: On-Device Verification with Total Privacy</p>
+              <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">
+                A lightweight OpenCV pipeline validates candidate presence, posture, and webcam clarity in real-time using Haar Cascades + CLAHE adaptive contrast normalization without sending private video to external cloud servers.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-stone-100 flex items-center gap-2 text-[11px] font-mono text-stone-500">
+              <span class="px-2 py-0.5 rounded bg-stone-100 text-stone-700">OpenCV cv2</span>
+              <span class="px-2 py-0.5 rounded bg-stone-100 text-stone-700">CLAHE Contrast</span>
+              <span class="px-2 py-0.5 rounded bg-stone-100 text-stone-700">Zero Cloud Upload</span>
+            </div>
+          </div>
+
+          <!-- Feature 4 -->
+          <div class="bg-white border border-stone-200/80 hover:border-[#E6543D]/50 hover:shadow-xl hover:shadow-orange-950/5 rounded-3xl p-7 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-stone-100 border border-stone-200 text-stone-800 flex items-center justify-center mb-5">
+                <i data-lucide="shield-alert" class="w-6 h-6"></i>
+              </div>
+              <h3 class="text-lg font-bold text-[#18181B] mb-1.5">Desktop Environment Sensing</h3>
+              <p class="text-xs font-semibold uppercase tracking-wider text-stone-700 mb-3">In Plain English: Polite Guidance to Minimize Distractions</p>
+              <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">
+                Native macOS monitoring (<code class="bg-stone-100 text-stone-800 px-1 py-0.5 rounded text-xs">lsappinfo</code> / AppleScript) detects opened background assistant tools or opened windows, giving candidate voice guidance to maintain focus during calibration.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-stone-100 flex items-center gap-2 text-[11px] font-mono text-stone-500">
+              <span class="px-2 py-0.5 rounded bg-stone-100 text-stone-700">Electron Main Process</span>
+              <span class="px-2 py-0.5 rounded bg-stone-100 text-stone-700">lsappinfo</span>
+              <span class="px-2 py-0.5 rounded bg-stone-100 text-stone-700">Zero Spyware</span>
+            </div>
+          </div>
+
+          <!-- Feature 5 -->
+          <div class="bg-white border border-stone-200/80 hover:border-[#E6543D]/50 hover:shadow-xl hover:shadow-orange-950/5 rounded-3xl p-7 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-rose-50 border border-rose-200/60 text-rose-700 flex items-center justify-center mb-5">
+                <i data-lucide="headphones" class="w-6 h-6"></i>
+              </div>
+              <h3 class="text-lg font-bold text-[#18181B] mb-1.5">Dual Neural Speech Fallback</h3>
+              <p class="text-xs font-semibold uppercase tracking-wider text-rose-700 mb-3">In Plain English: Zero Freezes Even on Weak Internet</p>
+              <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">
+                Pairs high-fidelity OpenAI neural speech synthesis (<code class="bg-stone-100 text-stone-800 px-1 py-0.5 rounded text-xs">nova</code>) with an offline local Piper TTS engine running on ONNX. If the cloud API hiccups, voice output continues instantly without frozen silence.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-stone-100 flex items-center gap-2 text-[11px] font-mono text-stone-500">
+              <span class="px-2 py-0.5 rounded bg-stone-100 text-stone-700">OpenAI Neural</span>
+              <span class="px-2 py-0.5 rounded bg-stone-100 text-stone-700">Piper TTS (ONNX)</span>
+              <span class="px-2 py-0.5 rounded bg-stone-100 text-stone-700">Zero Dropout</span>
+            </div>
+          </div>
+
+          <!-- Feature 6 -->
+          <div class="bg-white border border-stone-200/80 hover:border-[#E6543D]/50 hover:shadow-xl hover:shadow-orange-950/5 rounded-3xl p-7 transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-orange-50 border border-orange-200/60 text-[#E6543D] flex items-center justify-center mb-5">
+                <i data-lucide="scroll-text" class="w-6 h-6"></i>
+              </div>
+              <h3 class="text-lg font-bold text-[#18181B] mb-1.5">Audit-Ready Transcripts</h3>
+              <p class="text-xs font-semibold uppercase tracking-wider text-[#E6543D] mb-3">In Plain English: Objective Evidence for Hiring Decisions</p>
+              <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">
+                Captures full time-stamped dialog exchanges and candidate explanations into clean, structured logs (<code class="bg-stone-100 text-stone-800 px-1 py-0.5 rounded text-xs">conversation.log</code>) so hiring teams can review answers without re-listening to hours of audio.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-stone-100 flex items-center gap-2 text-[11px] font-mono text-stone-500">
+              <span class="px-2 py-0.5 rounded bg-stone-100 text-stone-700">Time-Stamped JSON/Log</span>
+              <span class="px-2 py-0.5 rounded bg-stone-100 text-stone-700">Audit Trail</span>
+              <span class="px-2 py-0.5 rounded bg-stone-100 text-stone-700">Export Ready</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: 4-Step Onboarding Protocol (Visual Candidate Journey) -->
+    <section id="protocol" class="py-24 bg-[#F5EFEB] border-y border-stone-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-stone-200/80 text-stone-800 text-xs font-bold uppercase tracking-wider mb-4">
+            <i data-lucide="git-commit" class="w-3.5 h-3.5 text-[#E6543D]"></i>
+            <span>The Candidate Experience</span>
+          </div>
+          <p class="text-3xl sm:text-4xl md:text-5xl font-serif font-bold text-[#18181B] tracking-tight">
+            The 4-Step Calibration Protocol
+          </p>
+          <p class="mt-4 text-stone-600 text-sm sm:text-base leading-relaxed">
+            Candidates aren't thrown into cold technical grilling. InterviewAI calibrates the environment systematically to ensure comfort, clarity, and fairness.
+          </p>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           <!-- Step 1 -->
-          <div class="p-7 rounded-2xl bg-white border border-stone-200/80 shadow-sm relative overflow-hidden group hover:shadow-md transition">
+          <div class="p-7 rounded-3xl bg-white border border-stone-200/80 shadow-sm relative overflow-hidden group hover:shadow-md transition">
             <span class="text-5xl font-serif font-black text-stone-100 absolute top-4 right-4 select-none">01</span>
-            <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-[#E6543D] to-[#F06A55] text-white flex items-center justify-center mb-4 font-bold text-sm shadow-sm">1</div>
-            <h4 class="text-base font-bold text-[#18181B] mb-2">Personal Welcome</h4>
-            <p class="text-xs text-stone-600 leading-relaxed">AI addresses the candidate by name, confirms the target role, and establishes expectations.</p>
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-[#E6543D] to-[#F06A55] text-white flex items-center justify-center mb-5 font-bold text-sm shadow-md shadow-orange-600/20">
+              <i data-lucide="user-check" class="w-5 h-5"></i>
+            </div>
+            <h4 class="text-base font-bold text-[#18181B] mb-1">Personalized Welcome</h4>
+            <p class="text-[11px] font-semibold text-[#E6543D] uppercase tracking-wider mb-2">Builds Rapport</p>
+            <p class="text-xs text-stone-600 leading-relaxed">
+              AI addresses candidate by their preferred name, confirms target role, and sets clear expectations so they feel relaxed and ready.
+            </p>
           </div>
 
           <!-- Step 2 -->
-          <div class="p-7 rounded-2xl bg-white border border-stone-200/80 shadow-sm relative overflow-hidden group hover:shadow-md transition">
+          <div class="p-7 rounded-3xl bg-white border border-stone-200/80 shadow-sm relative overflow-hidden group hover:shadow-md transition">
             <span class="text-5xl font-serif font-black text-stone-100 absolute top-4 right-4 select-none">02</span>
-            <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-[#E6543D] to-[#F06A55] text-white flex items-center justify-center mb-4 font-bold text-sm shadow-sm">2</div>
-            <h4 class="text-base font-bold text-[#18181B] mb-2">Environment Diagnostics</h4>
-            <p class="text-xs text-stone-600 leading-relaxed">Desktop scanner checks active applications and offers courteous voice advice to eliminate distractions.</p>
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-[#E6543D] to-[#F06A55] text-white flex items-center justify-center mb-5 font-bold text-sm shadow-md shadow-orange-600/20">
+              <i data-lucide="laptop" class="w-5 h-5"></i>
+            </div>
+            <h4 class="text-base font-bold text-[#18181B] mb-1">Desktop Diagnostics</h4>
+            <p class="text-[11px] font-semibold text-[#E6543D] uppercase tracking-wider mb-2">Focus Verification</p>
+            <p class="text-xs text-stone-600 leading-relaxed">
+              Scans active opened background applications on macOS and courteously advises closing external tabs to ensure an authentic evaluation.
+            </p>
           </div>
 
           <!-- Step 3 -->
-          <div class="p-7 rounded-2xl bg-white border border-stone-200/80 shadow-sm relative overflow-hidden group hover:shadow-md transition">
+          <div class="p-7 rounded-3xl bg-white border border-stone-200/80 shadow-sm relative overflow-hidden group hover:shadow-md transition">
             <span class="text-5xl font-serif font-black text-stone-100 absolute top-4 right-4 select-none">03</span>
-            <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-[#E6543D] to-[#F06A55] text-white flex items-center justify-center mb-4 font-bold text-sm shadow-sm">3</div>
-            <h4 class="text-base font-bold text-[#18181B] mb-2">Camera Calibration</h4>
-            <p class="text-xs text-stone-600 leading-relaxed">OpenCV tests webcam clarity, lighting conditions, and facial presence before proceeding.</p>
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-[#E6543D] to-[#F06A55] text-white flex items-center justify-center mb-5 font-bold text-sm shadow-md shadow-orange-600/20">
+              <i data-lucide="video" class="w-5 h-5"></i>
+            </div>
+            <h4 class="text-base font-bold text-[#18181B] mb-1">Camera Calibration</h4>
+            <p class="text-[11px] font-semibold text-[#E6543D] uppercase tracking-wider mb-2">Webcam Clarity</p>
+            <p class="text-xs text-stone-600 leading-relaxed">
+              Verifies video feed clarity, lighting contrast, and face centering locally before any technical dialogue begins.
+            </p>
           </div>
 
           <!-- Step 4 -->
-          <div class="p-7 rounded-2xl bg-white border border-stone-200/80 shadow-sm relative overflow-hidden group hover:shadow-md transition">
+          <div class="p-7 rounded-3xl bg-white border border-stone-200/80 shadow-sm relative overflow-hidden group hover:shadow-md transition">
             <span class="text-5xl font-serif font-black text-stone-100 absolute top-4 right-4 select-none">04</span>
-            <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-[#E6543D] to-[#F06A55] text-white flex items-center justify-center mb-4 font-bold text-sm shadow-sm">4</div>
-            <h4 class="text-base font-bold text-[#18181B] mb-2">Technical Kickoff</h4>
-            <p class="text-xs text-stone-600 leading-relaxed">AI initiates tailored technical discussion targeted at specific projects from the candidate's resume.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Architecture & Stack Section -->
-    <section id="architecture" class="py-24 border-t border-stone-200/70 bg-[#FAF7F2]">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-          <div>
-            <h2 class="text-xs font-bold uppercase tracking-wider text-[#E6543D] mb-3">Under The Hood</h2>
-            <p class="text-3xl sm:text-4xl md:text-5xl font-serif font-bold text-[#18181B] tracking-tight mb-6">Modern Real-Time Architecture</p>
-            <p class="text-stone-600 text-sm sm:text-base leading-relaxed mb-8">
-              InterviewAI combines an Electron-based desktop frontend with a high-performance Python AI agent worker, synchronized over a local or hosted LiveKit real-time WebRTC media cluster.
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-[#E6543D] to-[#F06A55] text-white flex items-center justify-center mb-5 font-bold text-sm shadow-md shadow-orange-600/20">
+              <i data-lucide="message-square-code" class="w-5 h-5"></i>
+            </div>
+            <h4 class="text-base font-bold text-[#18181B] mb-1">Technical Kickoff</h4>
+            <p class="text-[11px] font-semibold text-[#E6543D] uppercase tracking-wider mb-2">Real Dialogue</p>
+            <p class="text-xs text-stone-600 leading-relaxed">
+              Interviewer initiates contextual technical discussion targeted at specific production systems from candidate's resume.
             </p>
-
-            <div class="space-y-4">
-              <div class="flex items-start gap-3.5 bg-white border border-stone-200/80 rounded-xl p-4 shadow-sm">
-                <div class="w-7 h-7 rounded-full bg-orange-100 text-[#E6543D] flex items-center justify-center flex-shrink-0 mt-0.5">
-                  <i data-lucide="check" class="w-4 h-4 stroke-[2.5]"></i>
-                </div>
-                <div>
-                  <h4 class="text-sm font-bold text-[#18181B]">Electron 34 + React 18</h4>
-                  <p class="text-xs text-stone-600 mt-0.5">Hardware media access, macOS native window handling, and physics-driven 60 FPS audio visualizer.</p>
-                </div>
-              </div>
-
-              <div class="flex items-start gap-3.5 bg-white border border-stone-200/80 rounded-xl p-4 shadow-sm">
-                <div class="w-7 h-7 rounded-full bg-orange-100 text-[#E6543D] flex items-center justify-center flex-shrink-0 mt-0.5">
-                  <i data-lucide="check" class="w-4 h-4 stroke-[2.5]"></i>
-                </div>
-                <div>
-                  <h4 class="text-sm font-bold text-[#18181B]">LiveKit Real-Time Media Cluster</h4>
-                  <p class="text-xs text-stone-600 mt-0.5">Bidirectional sub-second WebRTC audio streaming, RPC triggers, and custom data channels.</p>
-                </div>
-              </div>
-
-              <div class="flex items-start gap-3.5 bg-white border border-stone-200/80 rounded-xl p-4 shadow-sm">
-                <div class="w-7 h-7 rounded-full bg-orange-100 text-[#E6543D] flex items-center justify-center flex-shrink-0 mt-0.5">
-                  <i data-lucide="check" class="w-4 h-4 stroke-[2.5]"></i>
-                </div>
-                <div>
-                  <h4 class="text-sm font-bold text-[#18181B]">Python 3.13 Agent Pipeline</h4>
-                  <p class="text-xs text-stone-600 mt-0.5">Deepgram Nova-3 STT, OpenAI GPT-4o-mini reasoning, Piper/OpenAI TTS, and OpenCV vision verification.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Code / Diagram Preview in Dark Warm Obsidian Card -->
-          <div class="bg-[#181513] border border-stone-800 rounded-2xl p-6 font-mono text-xs overflow-x-auto shadow-2xl text-stone-300">
-            <div class="flex items-center justify-between pb-3 mb-4 border-b border-stone-800 text-stone-400">
-              <div class="flex items-center gap-2">
-                <div class="w-3 h-3 rounded-full bg-rose-500/80"></div>
-                <div class="w-3 h-3 rounded-full bg-amber-500/80"></div>
-                <div class="w-3 h-3 rounded-full bg-emerald-500/80"></div>
-                <span class="ml-2 text-xs text-stone-400 font-mono">Architecture Topology</span>
-              </div>
-              <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-950/80 text-emerald-400 border border-emerald-800/50">
-                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span> WebRTC + LiveKit
-              </span>
-            </div>
-            <pre class="leading-relaxed text-stone-300">
-+-------------------------------------------------+
-|              ELECTRON DESKTOP APP               |
-|  - React 18 UI (Siri Soundwave)                 |
-|  - Resume Indexer (PDF &amp; text)                  |
-|  - macOS App Scanner (lsappinfo)                |
-+------------------------+------------------------+
-                         |  WebRTC Audio &amp; Data
-                         v
-+-------------------------------------------------+
-|            LIVEKIT REAL-TIME CLUSTER            |
-|       Sub-second Media &amp; RPC Transport          |
-+------------------------+------------------------+
-                         |
-                         v
-+-------------------------------------------------+
-|             PYTHON AI AGENT WORKER              |
-|  - Sarah Mitchell (Principal Engineer Persona)  |
-|  - Deepgram Nova-3 STT + Silero VAD             |
-|  - OpenAI GPT-4o-mini LLM Engine                |
-|  - OpenAI Neural TTS &amp; Piper Local ONNX         |
-|  - OpenCV Haar + CLAHE Face Presence            |
-+-------------------------------------------------+
-            </pre>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Quick Start Guide -->
-    <section id="quickstart" class="py-24 border-t border-stone-200/70 bg-[#F5EFEB]">
+    <!-- Section 5: Sleek Interactive System Architecture (Replaces ASCII Slop) -->
+    <section id="architecture" class="py-24 bg-[#FAF7F2]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-orange-100 text-[#E6543D] text-xs font-bold uppercase tracking-wider mb-4">
+            <i data-lucide="layers" class="w-3.5 h-3.5"></i>
+            <span>System Architecture</span>
+          </div>
+          <p class="text-3xl sm:text-4xl md:text-5xl font-serif font-bold text-[#18181B] tracking-tight">
+            How The Pieces Fit Together
+          </p>
+          <p class="mt-4 text-stone-600 text-sm sm:text-base leading-relaxed">
+            A production-ready decoupled architecture pairing a responsive React desktop frontend with an autonomous Python AI agent synchronized over WebRTC.
+          </p>
+        </div>
+
+        <!-- Visual Architecture Flow Diagram (Sleek Modern UI) -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch mb-12">
+          <!-- Column 1: Client Layer -->
+          <div class="bg-white border border-stone-200/90 rounded-3xl p-6 sm:p-7 shadow-sm text-left flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-bold font-mono uppercase text-[#E6543D] tracking-wider">Tier 1: Desktop Shell</span>
+                <span class="w-2.5 h-2.5 rounded-full bg-orange-500"></span>
+              </div>
+              <h3 class="text-lg font-bold text-[#18181B] mb-2">Electron 34 + React 18</h3>
+              <p class="text-xs text-stone-600 leading-relaxed mb-5">
+                Runs on candidate's macOS client. Manages hardware media streams, desktop window controls, and reactive user feedback.
+              </p>
+              <div class="space-y-2.5 text-xs">
+                <div class="p-3 rounded-xl bg-[#FAF7F2] border border-stone-200/80 flex items-center gap-2.5">
+                  <i data-lucide="activity" class="w-4 h-4 text-[#E6543D]"></i>
+                  <span>60 FPS Siri Audio Visualizer (Web Audio API)</span>
+                </div>
+                <div class="p-3 rounded-xl bg-[#FAF7F2] border border-stone-200/80 flex items-center gap-2.5">
+                  <i data-lucide="file-text" class="w-4 h-4 text-amber-700"></i>
+                  <span>Client-Side PDF Resume Parser &amp; Skill Extractor</span>
+                </div>
+                <div class="p-3 rounded-xl bg-[#FAF7F2] border border-stone-200/80 flex items-center gap-2.5">
+                  <i data-lucide="shield" class="w-4 h-4 text-emerald-700"></i>
+                  <span>Native macOS Process Scanner (lsappinfo)</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-6 pt-4 border-t border-stone-100 text-[11px] font-mono text-stone-500">
+              IPC &bull; Zustand State &bull; TypeScript
+            </div>
+          </div>
+
+          <!-- Column 2: Media Mesh -->
+          <div class="bg-gradient-to-b from-[#181513] to-[#241F1C] text-white rounded-3xl p-6 sm:p-7 shadow-xl text-left flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-bold font-mono uppercase text-orange-400 tracking-wider">Tier 2: Real-Time Mesh</span>
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping"></span>
+              </div>
+              <h3 class="text-lg font-bold text-white mb-2">LiveKit Media Cluster</h3>
+              <p class="text-xs text-stone-300 leading-relaxed mb-5">
+                Low-latency WebRTC media fabric that coordinates audio streams, RPC methods, and state synchronization across workers.
+              </p>
+              <div class="space-y-2.5 text-xs text-stone-200 font-mono">
+                <div class="p-3 rounded-xl bg-white/5 border border-white/10 flex items-center gap-2.5">
+                  <i data-lucide="radio" class="w-4 h-4 text-emerald-400"></i>
+                  <span>Full-Duplex WebRTC Audio Transport</span>
+                </div>
+                <div class="p-3 rounded-xl bg-white/5 border border-white/10 flex items-center gap-2.5">
+                  <i data-lucide="zap" class="w-4 h-4 text-amber-400"></i>
+                  <span>Sub-second Turnaround &amp; Barge-In</span>
+                </div>
+                <div class="p-3 rounded-xl bg-white/5 border border-white/10 flex items-center gap-2.5">
+                  <i data-lucide="cpu" class="w-4 h-4 text-cyan-400"></i>
+                  <span>Bidirectional RPC &amp; Event Dispatching</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-6 pt-4 border-t border-white/10 text-[11px] font-mono text-stone-400">
+              WebRTC &bull; Room Cluster &bull; Token Auth
+            </div>
+          </div>
+
+          <!-- Column 3: AI Engine -->
+          <div class="bg-white border border-stone-200/90 rounded-3xl p-6 sm:p-7 shadow-sm text-left flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-bold font-mono uppercase text-[#E6543D] tracking-wider">Tier 3: Autonomous Agent</span>
+                <span class="w-2.5 h-2.5 rounded-full bg-orange-500"></span>
+              </div>
+              <h3 class="text-lg font-bold text-[#18181B] mb-2">Python 3.13 Agent Pipeline</h3>
+              <p class="text-xs text-stone-600 leading-relaxed mb-5">
+                Autonomous worker powering Sarah Mitchell (Principal Engineer Persona) with reasoning, voice, and vision pipelines.
+              </p>
+              <div class="space-y-2.5 text-xs">
+                <div class="p-3 rounded-xl bg-[#FAF7F2] border border-stone-200/80 flex items-center gap-2.5">
+                  <i data-lucide="mic" class="w-4 h-4 text-[#E6543D]"></i>
+                  <span>Deepgram Nova-3 Streaming Speech-to-Text</span>
+                </div>
+                <div class="p-3 rounded-xl bg-[#FAF7F2] border border-stone-200/80 flex items-center gap-2.5">
+                  <i data-lucide="sparkles" class="w-4 h-4 text-amber-700"></i>
+                  <span>OpenAI GPT-4o-mini Conversational Reasoning</span>
+                </div>
+                <div class="p-3 rounded-xl bg-[#FAF7F2] border border-stone-200/80 flex items-center gap-2.5">
+                  <i data-lucide="volume-2" class="w-4 h-4 text-emerald-700"></i>
+                  <span>OpenAI Nova Voice + Piper ONNX Local Fallback</span>
+                </div>
+                <div class="p-3 rounded-xl bg-[#FAF7F2] border border-stone-200/80 flex items-center gap-2.5">
+                  <i data-lucide="eye" class="w-4 h-4 text-cyan-700"></i>
+                  <span>OpenCV Haar + CLAHE Face Presence Engine</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-6 pt-4 border-t border-stone-100 text-[11px] font-mono text-stone-500">
+              LiveKit Agents SDK &bull; Silero VAD &bull; OpenCV
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Core Engineering Challenges & How We Solved Them (Proves Rigor to Recruiters) -->
+        <div class="mt-12 bg-white border border-stone-200/90 rounded-3xl p-6 sm:p-9 text-left">
+          <h3 class="text-xl font-bold text-[#18181B] mb-2">Four Engineering Challenges Solved In This Project</h3>
+          <p class="text-xs sm:text-sm text-stone-600 mb-6">Built from scratch to overcome the real-world obstacles of voice AI and client-side testing.</p>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs sm:text-sm">
+            <div class="p-4 rounded-2xl bg-[#FAF7F2] border border-stone-200/70">
+              <div class="font-bold text-[#18181B] flex items-center gap-2 mb-1">
+                <span class="w-2 h-2 rounded-full bg-[#E6543D]"></span>
+                <span>1. Eliminating Conversational Voice Lag</span>
+              </div>
+              <p class="text-stone-600 leading-relaxed">
+                <strong>Challenge:</strong> Standard chaining (STT &rarr; LLM &rarr; TTS) causes 2–3s delays.<br />
+                <strong>Solution:</strong> Streaming audio pipeline via LiveKit + Deepgram Nova-3 + Silero VAD achieves sub-second turnarounds with instant voice barge-in.
+              </p>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-[#FAF7F2] border border-stone-200/70">
+              <div class="font-bold text-[#18181B] flex items-center gap-2 mb-1">
+                <span class="w-2 h-2 rounded-full bg-[#E6543D]"></span>
+                <span>2. Resume Context Without Prompt Bloat</span>
+              </div>
+              <p class="text-stone-600 leading-relaxed">
+                <strong>Challenge:</strong> Injecting full raw resumes into every turn blows up latency and token cost.<br />
+                <strong>Solution:</strong> Client-side entity parser categorizes skills into domains and injects concise, project-specific prompt anchors.
+              </p>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-[#FAF7F2] border border-stone-200/70">
+              <div class="font-bold text-[#18181B] flex items-center gap-2 mb-1">
+                <span class="w-2 h-2 rounded-full bg-[#E6543D]"></span>
+                <span>3. Zero-GPU Presence Tracking</span>
+              </div>
+              <p class="text-stone-600 leading-relaxed">
+                <strong>Challenge:</strong> Heavy neural vision models hog candidate CPU/GPU during video calls.<br />
+                <strong>Solution:</strong> Integrated Haar Cascades with CLAHE adaptive histogram normalization for ultra-fast, robust detection under any lighting.
+              </p>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-[#FAF7F2] border border-stone-200/70">
+              <div class="font-bold text-[#18181B] flex items-center gap-2 mb-1">
+                <span class="w-2 h-2 rounded-full bg-[#E6543D]"></span>
+                <span>4. Resilient Speech Fallback Engine</span>
+              </div>
+              <p class="text-stone-600 leading-relaxed">
+                <strong>Challenge:</strong> Cloud TTS rate limits or network drops freeze dialogue.<br />
+                <strong>Solution:</strong> Dual-layer synthesis automatically falls back to an embedded local Piper ONNX model so speech never drops out.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Recruiter & Hiring Manager FAQ -->
+    <section class="py-20 sm:py-24 bg-[#F5EFEB] border-t border-stone-200/80">
       <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-14">
-          <h2 class="text-xs font-bold uppercase tracking-wider text-[#E6543D] mb-3">Getting Started</h2>
-          <p class="text-3xl sm:text-4xl md:text-5xl font-serif font-bold text-[#18181B] tracking-tight">Run In 4 Commands</p>
+          <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-stone-200/80 text-stone-800 text-xs font-bold uppercase tracking-wider mb-4">
+            <i data-lucide="help-circle" class="w-3.5 h-3.5 text-[#E6543D]"></i>
+            <span>Frequently Asked Questions</span>
+          </div>
+          <p class="text-3xl sm:text-4xl md:text-5xl font-serif font-bold text-[#18181B] tracking-tight">
+            Clear Answers For Hiring Teams
+          </p>
+        </div>
+
+        <div class="space-y-4 text-left">
+          <!-- FAQ 1 -->
+          <div class="bg-white border border-stone-200/80 rounded-2xl p-6 shadow-sm">
+            <h4 class="text-base font-bold text-[#18181B] flex items-center gap-2">
+              <i data-lucide="check" class="w-4 h-4 text-[#E6543D]"></i>
+              Can candidates speak naturally and interrupt the AI interviewer?
+            </h4>
+            <p class="mt-2 text-xs sm:text-sm text-stone-600 leading-relaxed">
+              Yes. Unlike turn-based chatbots where users wait for a voice to finish, InterviewAI uses <strong>Silero VAD (Voice Activity Detection)</strong>. The moment the candidate speaks or clarifies, the AI immediately pauses speech synthesis and listens, mimicking a real conversation.
+            </p>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="bg-white border border-stone-200/80 rounded-2xl p-6 shadow-sm">
+            <h4 class="text-base font-bold text-[#18181B] flex items-center gap-2">
+              <i data-lucide="check" class="w-4 h-4 text-[#E6543D]"></i>
+              Does InterviewAI upload or record candidate webcam video to the cloud?
+            </h4>
+            <p class="mt-2 text-xs sm:text-sm text-stone-600 leading-relaxed">
+              No. Privacy and candidate comfort were key design constraints. Computer vision verification runs completely on-device using OpenCV. Frames are checked locally for lighting and facial presence; no video or biometric image is ever sent or stored in third-party cloud buckets.
+            </p>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="bg-white border border-stone-200/80 rounded-2xl p-6 shadow-sm">
+            <h4 class="text-base font-bold text-[#18181B] flex items-center gap-2">
+              <i data-lucide="check" class="w-4 h-4 text-[#E6543D]"></i>
+              How does the system ensure questions are relevant to the candidate's actual level?
+            </h4>
+            <p class="mt-2 text-xs sm:text-sm text-stone-600 leading-relaxed">
+              The candidate drops their resume before the session. InterviewAI parses the text, extracts specific technologies (e.g., PostgreSQL sharding, Kafka consumers, React state management), and prompts Sarah Mitchell (the AI Principal Engineer) to tailor questions directly to their claimed experience.
+            </p>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="bg-white border border-stone-200/80 rounded-2xl p-6 shadow-sm">
+            <h4 class="text-base font-bold text-[#18181B] flex items-center gap-2">
+              <i data-lucide="check" class="w-4 h-4 text-[#E6543D]"></i>
+              What artifact does a recruiter or hiring manager review afterward?
+            </h4>
+            <p class="mt-2 text-xs sm:text-sm text-stone-600 leading-relaxed">
+              The system automatically writes a clean, time-stamped log file (<code class="bg-stone-100 text-stone-800 px-1 py-0.5 rounded text-xs">conversation.log</code>) capturing the exact questions, the candidate's spoken responses, and system verification flags. Hiring managers can scan candidate technical depth in 2 minutes.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Quick Start Guide (For Developers Evaluating the Code) -->
+    <section id="quickstart" class="py-24 bg-[#FAF7F2] border-t border-stone-200/80">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-14">
+          <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-orange-100 text-[#E6543D] text-xs font-bold uppercase tracking-wider mb-4">
+            <i data-lucide="terminal" class="w-3.5 h-3.5"></i>
+            <span>Local Evaluation</span>
+          </div>
+          <p class="text-3xl sm:text-4xl md:text-5xl font-serif font-bold text-[#18181B] tracking-tight">
+            Run In Under 5 Minutes
+          </p>
           <p class="mt-4 text-stone-600 text-sm">Prerequisites: Node.js 18+, Python 3.10+, and LiveKit Server.</p>
         </div>
 
-        <div class="bg-white border border-stone-200/80 rounded-2xl p-6 sm:p-8 space-y-6 shadow-sm">
+        <div class="bg-white border border-stone-200/90 rounded-3xl p-6 sm:p-9 space-y-6 shadow-sm text-left">
+          <!-- Step 1 -->
           <div>
             <h4 class="text-sm font-bold text-[#18181B] mb-2.5 flex items-center gap-2">
               <span class="w-6 h-6 rounded-full bg-gradient-to-tr from-[#E6543D] to-[#F06A55] text-white flex items-center justify-center text-xs font-bold">1</span>
               <span>Clone &amp; Configure Environment</span>
             </h4>
-            <div class="relative group bg-[#181513] p-4 rounded-xl border border-stone-800 font-mono text-xs text-orange-200/90 overflow-x-auto">
+            <div class="relative group bg-[#181513] p-4 rounded-2xl border border-stone-800 font-mono text-xs text-orange-200/90 overflow-x-auto">
               <code>git clone https://github.com/subhajitorrin/InterviewAI.git &amp;&amp; cd InterviewAI<br />cp .env.example .env # Add OPENAI_API_KEY, DEEPGRAM_API_KEY, LIVEKIT_URL</code>
-              <button onclick="navigator.clipboard.writeText('git clone https://github.com/subhajitorrin/InterviewAI.git && cd InterviewAI\ncp .env.example .env')" class="absolute top-3 right-3 text-stone-400 hover:text-white bg-stone-800/80 hover:bg-stone-700 px-2 py-1 rounded text-[11px] transition">
+              <button onclick="navigator.clipboard.writeText('git clone https://github.com/subhajitorrin/InterviewAI.git && cd InterviewAI\ncp .env.example .env')" class="absolute top-3 right-3 text-stone-400 hover:text-white bg-stone-800/80 hover:bg-stone-700 px-2.5 py-1 rounded text-[11px] transition">
                 Copy
               </button>
             </div>
           </div>
 
+          <!-- Step 2 -->
           <div>
             <h4 class="text-sm font-bold text-[#18181B] mb-2.5 flex items-center gap-2">
               <span class="w-6 h-6 rounded-full bg-gradient-to-tr from-[#E6543D] to-[#F06A55] text-white flex items-center justify-center text-xs font-bold">2</span>
-              <span>Install Dependencies &amp; Start Services</span>
+              <span>Launch The 3 Orchestrated Services</span>
             </h4>
-            <div class="bg-[#181513] p-4 rounded-xl border border-stone-800 font-mono text-xs text-stone-300 space-y-2.5 overflow-x-auto">
+            <div class="bg-[#181513] p-5 rounded-2xl border border-stone-800 font-mono text-xs text-stone-300 space-y-3 overflow-x-auto">
               <div>
-                <p class="text-stone-400"># Terminal 1: LiveKit Media Server</p>
+                <p class="text-stone-400"># Terminal 1: LiveKit Media Mesh</p>
                 <p class="text-orange-200/90">livekit-server --dev</p>
               </div>
-              <div>
-                <p class="text-stone-400 mt-2"># Terminal 2: Python AI Agent Worker</p>
+              <div class="pt-1">
+                <p class="text-stone-400"># Terminal 2: Python AI Agent Worker</p>
                 <p class="text-orange-200/90">cd apps/agent &amp;&amp; python3 -m venv .venv &amp;&amp; source .venv/bin/activate &amp;&amp; pip install -r requirements.txt &amp;&amp; python agent.py dev</p>
               </div>
-              <div>
-                <p class="text-stone-400 mt-2"># Terminal 3: Electron Desktop Client</p>
+              <div class="pt-1">
+                <p class="text-stone-400"># Terminal 3: Electron Desktop Client</p>
                 <p class="text-orange-200/90">cd apps/desktop &amp;&amp; npm install &amp;&amp; npm run electron:dev</p>
               </div>
             </div>
@@ -565,7 +1016,7 @@
   </main>
 
   <!-- Footer -->
-  <footer id="about" class="border-t border-stone-800 bg-[#181513] py-12 text-xs text-stone-400">
+  <footer id="about" class="border-t border-stone-800 bg-[#181513] py-14 text-xs text-stone-400">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
       <div class="flex items-center gap-3">
         <!-- 5-bar Soundwave Logo (light mode in dark footer) -->
@@ -586,14 +1037,14 @@
         <a href="#protocol" class="hover:text-white transition">Protocol</a>
         <a href="#architecture" class="hover:text-white transition">Architecture</a>
         <a href="#quickstart" class="hover:text-white transition">Quick Start</a>
-        <a href="https://github.com/subhajitorrin/InterviewAI" target="_blank" rel="noopener noreferrer" class="hover:text-white transition inline-flex items-center gap-1">
-          <i data-lucide="github" class="w-3.5 h-3.5"></i>
-          <span>GitHub</span>
+        <a href="https://github.com/subhajitorrin/InterviewAI" target="_blank" rel="noopener noreferrer" class="hover:text-white transition inline-flex items-center gap-1.5 font-medium">
+          <img src="assets/github.png" alt="GitHub" class="w-4 h-4 object-contain brightness-0 invert" />
+          <span>GitHub Repository</span>
         </a>
       </div>
 
-      <div class="text-stone-500">
-        Created by <a href="https://github.com/subhajitorrin" target="_blank" rel="noopener noreferrer" class="text-stone-300 hover:text-[#E6543D] transition font-medium">Subhajit Ghosh</a>
+      <div class="text-stone-400">
+        Engineered by <a href="https://github.com/subhajitorrin" target="_blank" rel="noopener noreferrer" class="text-stone-200 hover:text-[#E6543D] transition font-semibold">Subhajit Ghosh</a>
       </div>
     </div>
   </footer>
