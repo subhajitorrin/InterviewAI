@@ -12,6 +12,14 @@ It dynamically inspects the candidate's uploaded resume (PDF/text), tailors in-d
 
 ---
 
+## 🎬 Live Demo
+
+[![InterviewAI Live Demo](assets/demo.gif)](https://pub-54b53270ca084c3cb6121e9adb5858a1.r2.dev/demo-interview.mp4)
+
+> 📹 **Click the GIF above to watch the full high-definition video walkthrough** or [open the demo video directly in your browser](https://pub-54b53270ca084c3cb6121e9adb5858a1.r2.dev/demo-interview.mp4).
+
+---
+
 ## ✨ Key Highlights
 
 - ⚡ **Low-Latency Full-Duplex Voice**: Natural conversational back-and-forth powered by **LiveKit WebRTC**, **Deepgram Nova-3 STT**, **Silero VAD**, and **OpenAI GPT-4o-mini**, with full interruption support.

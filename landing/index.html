@@ -76,6 +76,7 @@
       </a>
 
       <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-stone-700">
+        <a href="#demo" class="hover:text-black transition">Live Demo</a>
         <a href="#protocol" class="hover:text-black transition">How it works</a>
         <a href="#features" class="hover:text-black transition">Features</a>
         <a href="#architecture" class="hover:text-black transition">Tech Stack</a>
@@ -115,7 +116,8 @@
         </a>
 
         <!-- Navigation Links -->
-        <nav class="hidden md:flex items-center gap-8 lg:gap-10 text-sm font-semibold text-stone-800">
+        <nav class="hidden md:flex items-center gap-7 lg:gap-9 text-sm font-semibold text-stone-800">
+          <a href="#demo" class="hover:text-black transition-colors">Live Demo</a>
           <a href="#protocol" class="hover:text-black transition-colors">How it works</a>
           <a href="#features" class="hover:text-black transition-colors">Features</a>
           <a href="#architecture" class="hover:text-black transition-colors">Tech Stack</a>
@@ -306,6 +308,61 @@
         </div>
       </div>
     </div>
+
+    <!-- Live Demo Section (Interactive Video & GIF Preview) -->
+    <section id="demo" class="py-20 sm:py-24 bg-[#F5EFEB] border-b border-stone-200/80">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-orange-100 text-[#E6543D] text-xs font-bold uppercase tracking-wider mb-4">
+          <i data-lucide="play-circle" class="w-3.5 h-3.5"></i>
+          <span>See It In Action</span>
+        </div>
+        <h2 class="text-3xl sm:text-4xl md:text-5xl font-serif font-bold text-[#18181B] tracking-tight">
+          Watch a live technical interview
+        </h2>
+        <p class="mt-4 text-stone-600 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
+          Experience how InterviewAI conducts real-time voice assessment, verifies candidate presence, and dynamically interrogates system architectures.
+        </p>
+
+        <!-- Clickable Demo Card Opening Full Video -->
+        <div class="mt-10 relative group max-w-4xl mx-auto">
+          <a
+            href="https://pub-54b53270ca084c3cb6121e9adb5858a1.r2.dev/demo-interview.mp4"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="block relative rounded-3xl overflow-hidden border-2 border-stone-300/80 shadow-2xl bg-stone-900 group-hover:border-[#E6543D]/60 transition-all duration-300"
+          >
+            <!-- GIF Preview -->
+            <img
+              src="assets/demo.gif"
+              alt="InterviewAI Live Interview Walkthrough Demo"
+              class="w-full h-auto object-cover transform group-hover:scale-[1.01] transition-transform duration-500"
+            />
+
+            <!-- Hover Play Overlay -->
+            <div class="absolute inset-0 bg-stone-950/30 group-hover:bg-stone-950/20 backdrop-blur-[1px] flex items-center justify-center transition-all">
+              <div class="flex items-center gap-3 px-6 py-3.5 rounded-full bg-[#18181B]/90 hover:bg-[#E6543D] text-white text-sm font-semibold shadow-2xl border border-white/20 transition-all transform group-hover:scale-105">
+                <div class="w-7 h-7 rounded-full bg-[#E6543D] group-hover:bg-white text-white group-hover:text-[#E6543D] flex items-center justify-center transition-colors">
+                  <i data-lucide="play" class="w-3.5 h-3.5 fill-current ml-0.5"></i>
+                </div>
+                <span>Click to Watch Full Video Walkthrough</span>
+                <i data-lucide="external-link" class="w-4 h-4 opacity-80"></i>
+              </div>
+            </div>
+
+            <!-- Bottom Video Metadata Bar -->
+            <div class="absolute bottom-0 inset-x-0 p-4 bg-gradient-to-t from-stone-950/90 via-stone-950/60 to-transparent flex items-center justify-between text-white text-xs">
+              <div class="flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                <span class="font-mono text-stone-200">demo-interview.mp4 (Full HD)</span>
+              </div>
+              <span class="text-orange-300 font-semibold flex items-center gap-1">
+                <span>Open video stream</span> &rarr;
+              </span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
 
     <!-- Section 1: The Problem vs The Solution (Recruiter & Hiring Manager Value) -->
     <section class="py-20 sm:py-24 bg-[#FAF7F2]">
