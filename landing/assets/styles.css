@@ -1,0 +1,67 @@
+/* Custom styles for InterviewAI landing page */
+@keyframes float-slow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes float-reverse {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(8px);
+  }
+}
+
+.animate-float-slow {
+  animation: float-slow 6s ease-in-out infinite;
+}
+
+.animate-float-reverse {
+  animation: float-reverse 7s ease-in-out infinite;
+}
+
+/* Sound wave animation */
+.wave-bar {
+  transition: height 0.15s ease;
+  animation: soundWave 1.4s ease-in-out infinite alternate;
+}
+
+@keyframes soundWave {
+  0% { height: 20%; }
+  50% { height: 90%; }
+  100% { height: 35%; }
+}
+
+.wave-bar:nth-child(2) { animation-delay: 0.15s; }
+.wave-bar:nth-child(3) { animation-delay: 0.3s; }
+.wave-bar:nth-child(4) { animation-delay: 0.45s; }
+.wave-bar:nth-child(5) { animation-delay: 0.2s; }
+.wave-bar:nth-child(6) { animation-delay: 0.5s; }
+.wave-bar:nth-child(7) { animation-delay: 0.35s; }
+
+/* Custom smooth scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF7F2;
+}
+::-webkit-scrollbar-thumb {
+  background: #DDD5CA;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C4BAAC;
+}
+
+/* Editorial serif typography support */
+.font-serif {
+  font-family: 'Newsreader', 'Playfair Display', Georgia, serif;
+  font-optical-sizing: auto;
+}
+

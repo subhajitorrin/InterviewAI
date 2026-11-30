@@ -103,8 +103,8 @@ It dynamically inspects the candidate's uploaded resume (PDF/text), tailors in-d
 
 ### 1. Clone & Configure Environment
 ```bash
-git clone https://github.com/your-username/interview-ai.git
-cd interview-ai
+git clone https://github.com/subhajitorrin/InterviewAI.git
+cd InterviewAI
 
 # Create .env file with your API keys
 cat <<EOF > .env
@@ -202,5 +202,6 @@ interivew-ai/
 
 Developed as a demonstration of real-time multi-modal AI systems, WebRTC engineering, and desktop-native application architecture.
 
-- **Developer**: Subhajit Ghosh
+- **Developer**: [Subhajit Ghosh](https://github.com/subhajitorrin)
+- **Repository**: [github.com/subhajitorrin/InterviewAI](https://github.com/subhajitorrin/InterviewAI)
 - **Focus Areas**: Full Stack Engineering, Voice AI, Distributed Systems, Real-Time WebRTC Applications
