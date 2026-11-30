@@ -44,19 +44,16 @@
 .wave-bar:nth-child(6) { animation-delay: 0.5s; }
 .wave-bar:nth-child(7) { animation-delay: 0.35s; }
 
-/* Custom smooth scrollbar */
+/* Hide scrollbar while keeping scroll functionality */
+html, body {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
 ::-webkit-scrollbar {
-  width: 10px;
-}
-::-webkit-scrollbar-track {
-  background: #FAF7F2;
-}
-::-webkit-scrollbar-thumb {
-  background: #DDD5CA;
-  border-radius: 5px;
-}
-::-webkit-scrollbar-thumb:hover {
-  background: #C4BAAC;
+  display: none;  /* Chrome, Safari, and Opera */
+  width: 0;
+  height: 0;
 }
 
 /* Editorial serif typography support */
